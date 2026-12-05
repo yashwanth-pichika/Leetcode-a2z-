@@ -7,10 +7,7 @@ class Solution:
         for i in range(len(nums)):
             prefix_sum += nums[i]
 
-            if k != 0:
-                rem = prefix_sum % k
-            else:
-                rem = prefix_sum
+            rem = prefix_sum % k
 
             if rem in remainder_map:
                 if i - remainder_map[rem] >= 2:
